@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.0.2](https://github.com/GlueOps/github-actions-cleanup-deployment-prs/compare/v1.0.1...v1.0.2) (2026-12-03)
+
+
+### Bug Fixes
+
+* **deps:** patch bundled undici to 8.14.0 ([#46](https://github.com/GlueOps/github-actions-cleanup-deployment-prs/issues/46)) ([e81deb8](https://github.com/GlueOps/github-actions-cleanup-deployment-prs/commit/e81deb881c6c9616c2334b66cf230e4d5abc02d9))
+* **deps:** update actions, dev tooling and lockfile ([#47](https://github.com/GlueOps/github-actions-cleanup-deployment-prs/issues/47)) ([e9b93f2](https://github.com/GlueOps/github-actions-cleanup-deployment-prs/commit/e9b93f200ed4611f187223b7648e32e92978bb55))
+
+
+### Miscellaneous Chores
+
+* add Apache-2.0 LICENSE ([#12](https://github.com/GlueOps/github-actions-cleanup-deployment-prs/issues/12)) ([7c45ef6](https://github.com/GlueOps/github-actions-cleanup-deployment-prs/commit/7c45ef645a625aa603b21870b48654f78c8f7f3d))
+
 ## [1.0.1](https://github.com/GlueOps/github-actions-cleanup-deployment-prs/compare/v1.0.0...v1.0.1) (2026-07-04)
 
 
